@@ -1,0 +1,7 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{@apply bg-[#e3c9a5] text-[#4a3728] font-body;margin:0}
+.grid-bg{}
+.glass{@apply bg-gradient-to-b from-[#f7ead7] to-[#fffaf2] border border-[#f3e4cc] rounded-[2rem];box-shadow:0 12px 40px rgba(59,35,20,.20)}
+.neon-btn{@apply font-semibold rounded-full px-8 py-3 text-white bg-[#3b2314] transition focus:outline-none focus-visible:ring-4 ring-[#a9744a]/50 disabled:opacity-40 disabled:cursor-not-allowed}
+.neon-btn:not(:disabled):hover{@apply bg-[#5a3820]}
+.ghost-btn{@apply font-semibold rounded-full px-8 py-3 border border-[#cdb392] text-[#4a3728] hover:border-[#3b2314] transition focus:outline-none focus-visible:ring-4 ring-[#a9744a]/50}
